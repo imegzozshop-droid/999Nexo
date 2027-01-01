@@ -1,3 +1,1 @@
 # log
-{"ts":"2027-01-01T12:29:28.595Z","type":"email","email":"javid.client@atomicmail.io"}
-{"ts":"2027-01-01T12:31:15.178Z","type":"email","email":"imegzoz.shop@gmail.com"}
